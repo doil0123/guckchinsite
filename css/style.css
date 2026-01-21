@@ -58,3 +58,172 @@ h1 {
 h2 {
     margin: 40px 0 10px;
 }
+body {
+  margin: 0;
+  font-family: 'Pretendard', sans-serif;
+  background: #0f0f0f;
+  color: white;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 40px;
+}
+
+.nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+.hero1 {
+  text-align: center;
+  padding: 120px 20px;
+}
+
+.hero1 h1 {
+  font-size: 56px;
+}
+
+.hero1 p {
+  opacity: 0.7;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  border: 1px solid white;
+  color: white;
+  margin: 10px;
+}
+
+.btn.primary {
+  background: white;
+  color: black;
+}
+
+.features {
+  display: flex;
+  gap: 20px;
+  padding: 40px;
+}
+
+.card {
+  flex: 1;
+  padding: 30px;
+  background: #1a1a1a;
+  border-radius: 12px;
+}
+
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero1 h1 {
+  font-size: 56px;
+  margin-bottom: 10px;
+}
+
+.hero1 p {
+  font-size: 18px;
+  opacity: 0.8;
+}
+.nav a {
+  color: rgb(0, 0, 0);
+}
+
+
+.hero {
+  height: 100vh;
+  background-image: url("../images/hero1.jpg");
+  background-size: cover;
+  background-position: center right;
+  position: relative;
+}
+
+.hero-content {
+  position: absolute;
+  left: 120px;
+  bottom: 160px;
+  color: white;
+}
+
+.hero-content h1 {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.hero-content p {
+  opacity: 0.8;
+  margin-bottom: 24px;
+}
+
+
+.hero-btn {
+  display: inline-block;
+  padding: 14px 32px;
+  background: white;
+  color: black;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    circle at left,
+    rgba(0,0,0,0.2),
+    rgba(0,0,0,0.85)
+  );
+}
+
+nav ul li a {
+  position: relative;
+}
+
+nav ul li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  height: 2px;
+  background: #00ffcc;
+  transition: width 0.3s ease;
+}
+
+nav ul li a:hover::after {
+  width: 100%;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+  padding: 8px 14px;
+  transition: all 0.3s ease;
+}
+
+.logo {
+  color: #092025;
+}
+
